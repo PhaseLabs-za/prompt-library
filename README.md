@@ -6,6 +6,26 @@ prompt is on your clipboard with the window already gone.
 
 Nothing leaves your machine: no account, no sync service, no network calls.
 
+![The library: nine prompt cards with coloured spines, filed on four shelves](docs/screenshots/01-library.webp)
+
+## What it looks like
+
+**A shelf at a time.** Each shelf in the index has its own colour, and that
+colour is the spine of every card filed there.
+
+![The Writing shelf, showing three of its prompts](docs/screenshots/03-shelves.webp)
+
+**Find it by half a memory.** Every word you type has to match a title, a tag, a
+shelf name or the prompt body itself — so `review` narrows nine prompts to one.
+
+![Search filtered down to a single prompt](docs/screenshots/02-search.webp)
+
+**Write and edit without leaving the keyboard.** `⌘N` starts a new prompt,
+`⌘E` opens the selected one, `⌘⌫` removes it, `⌘↵` files it away. A shelf is
+picked from the ones you already have, or typed fresh.
+
+![The composer with a half-written prompt](docs/screenshots/04-composer.webp)
+
 ## The interface
 
 - **Shelves** — name a shelf when you file a prompt and it shows up in the left
