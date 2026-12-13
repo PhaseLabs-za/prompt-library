@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 PhaseLabs. Created by clschalkwyk.
+
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { bridge } from "./lib/bridge";
 import { collectionsOf, newId, parseTags, titleFromBody } from "./lib/library";

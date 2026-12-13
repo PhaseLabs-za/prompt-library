@@ -2,7 +2,8 @@
 name = "prompt-library"
 version = "0.1.0"
 description = "A cute little library for your prompts"
-authors = ["raven"]
+authors = ["PhaseLabs", "clschalkwyk"]
+license = "AGPL-3.0-or-later"
 edition = "2021"
 
 [lib]

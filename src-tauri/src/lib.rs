@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 PhaseLabs. Created by clschalkwyk.
+
 use std::fs;
 use std::path::PathBuf;
 

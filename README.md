@@ -77,6 +77,22 @@ const SUMMON: (Modifiers, Code) = (Modifiers::ALT.union(Modifiers::SUPER), Code:
 If another app already owns the combination, the library keeps a normal dock
 icon so you can still open it.
 
+## Licence
+
+Marginalia is free software under the **GNU Affero General Public License,
+version 3 or later**. Use it, read it, change it, share it.
+
+If you distribute a modified version — or run one as a network service — it has
+to stay under the same licence, and this credit has to travel with it:
+
+```
+Marginalia — a prompt library you can summon
+Copyright (C) 2026 PhaseLabs. Created by clschalkwyk.
+https://github.com/PhaseLabs-za/prompt-library
+```
+
+The full text is in [LICENSE](LICENSE).
+
 ## Layout
 
 ```
