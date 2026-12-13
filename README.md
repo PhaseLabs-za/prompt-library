@@ -91,7 +91,9 @@ Copyright (C) 2026 PhaseLabs. Created by clschalkwyk.
 https://github.com/PhaseLabs-za/prompt-library
 ```
 
-The full text is in [LICENSE](LICENSE).
+The full text is in [LICENSE](LICENSE) — kept unmodified so licence scanners
+recognise it. The copyright notices sit in the source headers (`SPDX-License-
+Identifier: AGPL-3.0-or-later`), in `package.json`, in `Cargo.toml`, and here.
 
 ## Layout
 
